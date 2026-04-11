@@ -97,4 +97,4 @@
 Welcome to submit Issues and Pull Requests!  
 Any questions or suggestions？Please contact Max Kong (Carnegie Mellon University, Pittsburgh, PA).
 
-Zheyuan (Max) Kong: kongzheyuan@outlook.com | zheyuank@andrew.cmu.edu
+Zheyuan (Max) Kong: kongzheyuan@outlook.com | zheyuank@tepper.cmu.edu
