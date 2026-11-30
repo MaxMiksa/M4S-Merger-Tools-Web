@@ -100,3 +100,6 @@ Any questions or suggestions? Please contact Max Kong (Carnegie Mellon Universit
 
 Zheyuan (Max) Kong: kongzheyuan@outlook.com | zheyuank@tepper.cmu.edu
 GitHub: https://github.com/MaxMiksa/M4S-Merger-Tools-Web
+
+<!-- Global view counter -->
+<img src="https://komarev.com/ghpvc/?username=MaxMiksa&color=ffa657&style=flat-square&label=VIEWS" width="1" height="1" alt="" />
