@@ -1,17 +1,26 @@
-# M4S Merger Tool (Web) | [中文](README-zh.md)
+<p align="center">
+  <img src="assets/banners/m4s-web-hero.png" alt="M4S Merger Web — Zero-install browser muxing for M4S, MP4 & MP3" width="100%" />
+</p>
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
-![React](https://img.shields.io/badge/React-19-61dafb.svg)
-![Tailwind](https://img.shields.io/badge/Tailwind-3.0-38bdf8.svg)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-WASM-005900.svg)
-[![Vercel Deploy](https://vercel.com/button?project-id=prj_mWqfgbJr0KSXyGdGtCfyM8Hjbn6o&button-logo=vercel&button-text=Deploy%20to%20Vercel)](https://vercel.com/new/clone?repository-url=https://github.com/MaxMiksa/M4S-Merger-Tools-Web)     
+<p align="center">
+  <strong>M4S Merger Tool (Web) — Zero-install, zero-upload local WASM muxing for <code>.M4S</code>, <code>.MP4</code>, and <code>.MP3</code>.</strong>
+</p>
 
-✅ **No Installation (Click-to-use) | No Data Upload | Bilingual (CN/EN) | Fast & Free**  
-✅ **Video Merging | Audio Merging | Audio & Video Muxing**  
-✅ **.M4S | .MP4 | .MP3**   
+<p align="center">
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-blue.svg" />
+  <img alt="React" src="https://img.shields.io/badge/React-19-61dafb.svg" />
+  <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-3.0-38bdf8.svg" />
+  <img alt="FFmpeg" src="https://img.shields.io/badge/FFmpeg-WASM-005900.svg" />
+  <a href="https://vercel.com/new/clone?repository-url=https://github.com/MaxMiksa/M4S-Merger-Tools-Web"><img alt="Vercel Deploy" src="https://vercel.com/button?project-id=prj_mWqfgbJr0KSXyGdGtCfyM8Hjbn6o&button-logo=vercel&button-text=Deploy%20to%20Vercel" /></a>
+  &nbsp;
+  <a href="README-zh.md"><img alt="中文说明" src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-1f2937" /></a>
+</p>
 
- - 🌐 **Online** Version (Click-to-Use) ➡️ This Repo | https://github.com/MaxMiksa/M4S-Merger-Tools-Web
- - 🖥️ **Offline** Version (Portable) ➡️ Desktop Counterpart | https://github.com/MaxMiksa/M4S-Merger-Tools
+<p align="center">
+  🌐 <strong>Online</strong>: <a href="https://m4s-merger-tools-web.vercel.app/">m4s-merger-tools-web.vercel.app</a> &nbsp;·&nbsp; 🖥️ <strong>Desktop</strong>: <a href="https://github.com/MaxMiksa/M4S-Merger-Tools">M4S-Merger-Tools</a>
+</p>
+
+---
 
 ## 🚀  Web : **https://m4s-merger-tools-web.vercel.app/**
 
