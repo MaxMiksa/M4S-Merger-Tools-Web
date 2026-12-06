@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <strong>M4S 合并工具 (Web) — 无需安装、无需上传数据，在浏览器本地直接合并 <code>.M4S</code>、<code>.MP4</code> 与 <code>.MP3</code>。</strong>
-</p>
-
-<p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue.svg" />
   <img alt="React" src="https://img.shields.io/badge/React-19-61dafb.svg" />
   <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-3.0-38bdf8.svg" />
@@ -17,6 +13,8 @@
 </p>
 
 <p align="center">
+  <strong>M4S 合并工具 (Web) — 无需安装、无需上传数据，在浏览器本地直接合并 <code>.M4S</code>、<code>.MP4</code> 与 <code>.MP3</code>。</strong>
+  <br />
   🌐 <strong>在线版</strong>：<a href="https://m4s-merger-tools-web.vercel.app/">m4s-merger-tools-web.vercel.app</a> &nbsp;·&nbsp; 🖥️ <strong>离线桌面版</strong>：<a href="https://github.com/MaxMiksa/M4S-Merger-Tools">M4S-Merger-Tools</a>
 </p>
 

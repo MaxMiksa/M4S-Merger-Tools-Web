@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <strong>M4S Merger Tool (Web) — Zero-install, zero-upload local WASM muxing for <code>.M4S</code>, <code>.MP4</code>, and <code>.MP3</code>.</strong>
-</p>
-
-<p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue.svg" />
   <img alt="React" src="https://img.shields.io/badge/React-19-61dafb.svg" />
   <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-3.0-38bdf8.svg" />
@@ -17,6 +13,8 @@
 </p>
 
 <p align="center">
+  <strong>M4S Merger Tool (Web) — Zero-install, zero-upload local WASM muxing for <code>.M4S</code>, <code>.MP4</code>, and <code>.MP3</code>.</strong>
+  <br />
   🌐 <strong>Online</strong>: <a href="https://m4s-merger-tools-web.vercel.app/">m4s-merger-tools-web.vercel.app</a> &nbsp;·&nbsp; 🖥️ <strong>Desktop</strong>: <a href="https://github.com/MaxMiksa/M4S-Merger-Tools">M4S-Merger-Tools</a>
 </p>
 
